@@ -129,7 +129,7 @@
     "@types/jsdom": "^30.0.0",
     "@types/node": "^20.19.19",
     "@types/vscode": "1.85.0",
-    "@vscode/vsce": "^4.0.0",
+    "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.28.2",
     "jsdom": "^26.1.0",
     "typescript": "^5.9.3"
